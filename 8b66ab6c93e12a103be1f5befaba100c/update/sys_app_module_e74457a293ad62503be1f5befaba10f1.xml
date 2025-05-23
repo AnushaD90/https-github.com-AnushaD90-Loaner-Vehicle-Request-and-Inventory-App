@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
     <sys_app_module action="INSERT_OR_UPDATE">
-        <active>true</active>
+        <active>false</active>
         <application display_value="Vehicle Tracker">974457a293ad62503be1f5befaba10ec</application>
         <assessment/>
         <device_type/>
@@ -25,7 +25,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>e74457a293ad62503be1f5befaba10f1</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Vehicle Trackers</sys_name>
         <sys_overrides/>
         <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1465817_lva">8b66ab6c93e12a103be1f5befaba100c</sys_package>
@@ -33,7 +33,7 @@
         <sys_scope display_value="Loaner Vehicle Request and Inventory">8b66ab6c93e12a103be1f5befaba100c</sys_scope>
         <sys_update_name>sys_app_module_e74457a293ad62503be1f5befaba10f1</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-05-19 20:16:33</sys_updated_on>
+        <sys_updated_on>2025-05-23 20:41:41</sys_updated_on>
         <timeline_page/>
         <title>Vehicle Trackers</title>
         <uncancelable>false</uncancelable>
