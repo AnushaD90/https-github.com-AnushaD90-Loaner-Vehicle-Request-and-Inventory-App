@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>assigned_to</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-24 20:10:06</sys_created_on>
+        <sys_id>72a289d89371e2103be1f5befaba1085</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>assigned_to</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1465817_lva">8b66ab6c93e12a103be1f5befaba100c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">8b66ab6c93e12a103be1f5befaba100c</sys_scope>
+        <sys_update_name>sys_ui_policy_action_72a289d89371e2103be1f5befaba1085</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-24 20:10:06</sys_updated_on>
+        <table>x_1465817_lva_vehicle_tracker</table>
+        <ui_policy display_value="Make Assigned to, Location, Date Requested, Expected Return Date Mandatory if Vehicle Status is Pending Release or Out on Field">2f4281d89371e2103be1f5befaba1063</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=72a289d89371e2103be1f5befaba1085"/>
+</record_update>
