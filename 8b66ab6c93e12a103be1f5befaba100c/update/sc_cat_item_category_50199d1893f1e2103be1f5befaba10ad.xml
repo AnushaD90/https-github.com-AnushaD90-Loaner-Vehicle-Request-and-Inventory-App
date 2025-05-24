@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Request Loaner Vehicle">0ae791d493f1e2103be1f5befaba10d0</sc_cat_item>
+        <sc_category display_value="Loaner Vehicle">e7485dd493f1e2103be1f5befaba10b7</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-24 21:47:30</sys_created_on>
+        <sys_id>50199d1893f1e2103be1f5befaba10ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Loaner Vehicle.Request Loaner Vehicle</sys_name>
+        <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1465817_lva">8b66ab6c93e12a103be1f5befaba100c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Vehicle Request and Inventory">8b66ab6c93e12a103be1f5befaba100c</sys_scope>
+        <sys_update_name>sc_cat_item_category_50199d1893f1e2103be1f5befaba10ad</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-24 21:47:30</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>
