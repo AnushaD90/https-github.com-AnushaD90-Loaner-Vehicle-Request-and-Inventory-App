@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ceb9232493252a103be1f5befaba104a" label="Loaner Vehicle Catalog" max_length="40" name="x_1465817_lva_loaner_vehicle_catalog" type="collection">
+        <element label="Image" max_length="40" name="image" type="user_image"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Available" sequence="100" value="available"/>
+                <element inactive_on_update="false" label="Decommissioned" sequence="300" value="decommissioned"/>
+                <element inactive_on_update="false" label="Unavailable" sequence="200" value="unavailable"/>
+                <element inactive_on_update="false" label="Out on Field" sequence="0" value="Out on Field"/>
+                <element inactive_on_update="false" label="Maintenance" sequence="0" value="Maintenance"/>
+            </choice>
+        </element>
+        <element label="Vehicle Year" max_length="100" name="vehicle_year" type="string"/>
+        <element label="Vehicle Model" max_length="100" name="vehicle_model" type="string"/>
+        <element label="Vehicle Make" max_length="100" name="vehicle_make" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Vehicle Description" max_length="1000" name="vehicle_description" type="string"/>
+    </element>
+</database>

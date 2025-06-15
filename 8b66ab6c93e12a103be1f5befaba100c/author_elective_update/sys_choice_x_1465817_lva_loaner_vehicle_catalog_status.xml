@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2025-05-13 16:46:28</sys_created_on>
-            <sys_id>efaae36493252a103be1f5befaba101b</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>status</sys_name>
             <sys_package display_value="Loaner Vehicle Request and Inventory" source="x_1465817_lva">8b66ab6c93e12a103be1f5befaba100c</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2025-05-15 15:38:01</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>d83ee1559365ea103be1f5befaba1056</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-05-15 15:38:01</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2025-05-15 15:38:01</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>d43ee1559365ea103be1f5befaba1034</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-05-15 15:38:01</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2025-05-13 16:46:28</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>237ae36493252a103be1f5befaba1017</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-05-13 16:46:28</sys_updated_on>
@@ -90,7 +86,6 @@
             <sys_created_on>2025-05-13 16:46:50</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>c0ba6f2493252a103be1f5befaba106a</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-05-13 16:47:06</sys_updated_on>
@@ -110,7 +105,6 @@
             <sys_created_on>2025-05-13 16:47:18</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>78caabe093252a103be1f5befaba1031</sys_id>
             <sys_mod_count>2</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-05-13 16:47:37</sys_updated_on>
